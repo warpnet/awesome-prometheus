@@ -142,6 +142,7 @@ The lists below contain all the official Prometheus exporters that are maintaine
 - [StatsD exporter](https://github.com/prometheus/statsd_exporter) - The exporter for StatsD metrics.
 
 ### Miscellaneous
+- [Prometheus Storage Calculator](https://opshubs.space/tools/prometheus-storage-calculator/) - Free browser-based calculator to estimate Prometheus TSDB disk usage, WAL headroom, and `retention.size` flags.
 - [Blackbox](https://github.com/prometheus/blackbox_exporter) - The Blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
 
 ## Alertmanager
